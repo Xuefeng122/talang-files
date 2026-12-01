@@ -1,0 +1,25 @@
+=== top 15 by pseudocode size ===
+ 97086  0x28c70.c
+ 62979  0x27824.c
+ 29492  0xb50c.c
+ 15171  0x1df6c.c
+ 14293  0x2df74.c
+  8575  0x20750.c
+  8280  0x257c0.c
+  2308  0x31b5c.c
+  1658  0x27ec8.c
+   920  0x2d850.c
+   783  0x30af4.c
+   735  0x29620.c
+   711  0x22138.c
+   704  0x292bc.c
+   686  0x2913c.c
+
+=== callers of FUN_000087b0 / PTR_LAB_000488f8 ===
+FUN_000087b0 -> 0x87b0.c (total 1)
+PTR_LAB_000488f8 -> 0x257c0.c (total 1)
+PTR_FUN_00046ad0 -> 0x4000.c (total 1)
+DAT_00042488 -> 0x257c0.c (total 1)
+
+=== bodies containing objc_msgSend and >800 chars (non-stub) ===
+0x28c70.c, 0x1df6c.c, 0x2df74.c, 0x257c0.c total 4

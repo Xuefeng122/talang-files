@@ -1,0 +1,28 @@
+0x416ce len103 hex=9780d535ad806bcc938cc7ff346e4cbf17ff1418bebe524200ba5d2f48621e4804d233290439d27400000000000000000000253ff8c461a985ff26008662a9008653ab26ea5e5f000000000000000000000084ccfa1a60911042ad748ba7635e06716a0e06a6b4 | bestXOR k=0x23 score=57/103 -> b"\xb4\xa3\xf6\x16\x8e\xa3H\xef\xb0\xaf\xe4\xdc\x17Mo\x9c4\xdc7;\x9d\x9dqa#\x99~\x0ckA=k'\xf1\x10\n'\x1a\xf1W##########\x06\x1c\xdb\xe7B\x8a\xa6\xdc\x05#\xa5A\x8a#\xa5p\x88\x05\xc9}|###########\xa7\xef\xd99C\xb23a\x8eW\xa8\x84@}%RI-%\x85\x97"
+0x4043f len16 hex=454286586cc34bbfa75d0925dd82f996 | bestXOR k=0x00 score=7/16 -> b'EB\x86Xl\xc3K\xbf\xa7]\t%\xdd\x82\xf9\x96'
+0x4047b len16 hex=c15dc0243be7e100fb9334a963aad67d | bestXOR k=0x80 score=8/16 -> b'A\xdd@\xa4\xbbga\x80{\x13\xb4)\xe3*V\xfd'
+0x40373 len16 hex=762c961170c52e25934454000072b906 | bestXOR k=0x40 score=10/16 -> b'6l\xd6Q0\x85ne\xd3\x04\x14@@2\xf9F'
+0x40425 len16 hex=ef24a7a01ef1b8f99579a0bd5b72371c | bestXOR k=0xc0 score=9/16 -> b'/\xe4g`\xde1x9U\xb9`}\x9b\xb2\xf7\xdc'
+0x40358 len16 hex=f474bdcecac3d1b89365ca145152bbcd | bestXOR k=0x80 score=10/16 -> b't\xf4=NJCQ8\x13\xe5J\x94\xd1\xd2;M'
+0x403a0 len16 hex=606612a47a5387811c82524003912831 | bestXOR k=0x20 score=9/16 -> b'@F2\x84Zs\xa7\xa1<\xa2r`#\xb1\x08\x11'
+0x4033c len16 hex=256156798c115e0bed39d3866e16513c | bestXOR k=0x00 score=9/16 -> b'%aVy\x8c\x11^\x0b\xed9\xd3\x86n\x16Q<'
+0x4048e len16 hex=242906372db7e8000000000000000000 | bestXOR k=0x40 score=14/16 -> b'diFwm\xf7\xa8@@@@@@@@@'
+0x40328 len24 hex=9dede2d77ebcfc5302ab5597b42cfdbf239d362625615679 | bestXOR k=0x00 score=11/24 -> b'\x9d\xed\xe2\xd7~\xbc\xfcS\x02\xabU\x97\xb4,\xfd\xbf#\x9d6&%aVy'
+
+plaintext runs in __data: 14
+0x401a1 b'%e7bFP7'
+0x4020f b'#C5E}>'
+0x4025f b'Git=07'
+0x4033a b'6&%aVy'
+0x40bb3 b'(7G>o('
+0x40ef7 b'}rX;S^'
+0x413fe b'uEAyV^'
+0x414ea b'9*Zd3dw'
+0x41e80 b'om8sqK'
+0x4231b b"* jn'd"
+0x42359 b'>ILX1<V'
+0x42389 b'd#qiOmN'
+0x4265d b'"]z8{:I'
+0x4271a b')[F}|v'
+
+plaintext runs in 0x3c000-0x40000: 0

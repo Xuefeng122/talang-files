@@ -1,0 +1,1762 @@
+[
+  {
+    "addr": "0x40328",
+    "value": "Liberty"
+  },
+  {
+    "addr": "0x40329",
+    "value": "iberty"
+  },
+  {
+    "addr": "0x4032a",
+    "value": "berty"
+  },
+  {
+    "addr": "0x4033c",
+    "value": "TweakInject"
+  },
+  {
+    "addr": "0x4033d",
+    "value": "weakInject"
+  },
+  {
+    "addr": "0x4033e",
+    "value": "eakInject"
+  },
+  {
+    "addr": "0x4033f",
+    "value": "akInject"
+  },
+  {
+    "addr": "0x40340",
+    "value": "kInject"
+  },
+  {
+    "addr": "0x40341",
+    "value": "Inject"
+  },
+  {
+    "addr": "0x40342",
+    "value": "nject"
+  },
+  {
+    "addr": "0x40358",
+    "value": "MobileSubstrate"
+  },
+  {
+    "addr": "0x40359",
+    "value": "obileSubstrate"
+  },
+  {
+    "addr": "0x4035a",
+    "value": "bileSubstrate"
+  },
+  {
+    "addr": "0x4035b",
+    "value": "ileSubstrate"
+  },
+  {
+    "addr": "0x4035c",
+    "value": "leSubstrate"
+  },
+  {
+    "addr": "0x4035d",
+    "value": "eSubstrate"
+  },
+  {
+    "addr": "0x4035e",
+    "value": "Substrate"
+  },
+  {
+    "addr": "0x4035f",
+    "value": "ubstrate"
+  },
+  {
+    "addr": "0x40360",
+    "value": "bstrate"
+  },
+  {
+    "addr": "0x40361",
+    "value": "strate"
+  },
+  {
+    "addr": "0x40362",
+    "value": "trate"
+  },
+  {
+    "addr": "0x40373",
+    "value": "libcycript"
+  },
+  {
+    "addr": "0x40374",
+    "value": "ibcycript"
+  },
+  {
+    "addr": "0x40375",
+    "value": "bcycript"
+  },
+  {
+    "addr": "0x40376",
+    "value": "cycript"
+  },
+  {
+    "addr": "0x40377",
+    "value": "ycript"
+  },
+  {
+    "addr": "0x40378",
+    "value": "cript"
+  },
+  {
+    "addr": "0x403a0",
+    "value": "Sub¤zrateInserterÙ"
+  },
+  {
+    "addr": "0x403a1",
+    "value": "ub¤zrateInserterÙ"
+  },
+  {
+    "addr": "0x403a2",
+    "value": "b¤zrateInserterÙ"
+  },
+  {
+    "addr": "0x403a3",
+    "value": "strateInserter"
+  },
+  {
+    "addr": "0x403a4",
+    "value": "trateInserter"
+  },
+  {
+    "addr": "0x403a5",
+    "value": "rateInserterÙ"
+  },
+  {
+    "addr": "0x403a6",
+    "value": "ateInserterÙ"
+  },
+  {
+    "addr": "0x403a7",
+    "value": "teInserterÙ"
+  },
+  {
+    "addr": "0x403a8",
+    "value": "eInserterÙ"
+  },
+  {
+    "addr": "0x403a9",
+    "value": "InserterÙ"
+  },
+  {
+    "addr": "0x403aa",
+    "value": "nserterÙ"
+  },
+  {
+    "addr": "0x403ab",
+    "value": "serterÙ"
+  },
+  {
+    "addr": "0x403ac",
+    "value": "erterÙ"
+  },
+  {
+    "addr": "0x403ad",
+    "value": "rterÙ"
+  },
+  {
+    "addr": "0x403e0",
+    "value": "__objc_classlist"
+  },
+  {
+    "addr": "0x403e1",
+    "value": "_objc_classlist"
+  },
+  {
+    "addr": "0x403e2",
+    "value": "objc_classlist"
+  },
+  {
+    "addr": "0x403e3",
+    "value": "bjc_classlist"
+  },
+  {
+    "addr": "0x403e4",
+    "value": "jc_classlist"
+  },
+  {
+    "addr": "0x403e5",
+    "value": "c_classlist"
+  },
+  {
+    "addr": "0x403e6",
+    "value": "_classlist"
+  },
+  {
+    "addr": "0x403e7",
+    "value": "classlist"
+  },
+  {
+    "addr": "0x403e8",
+    "value": "lasslist"
+  },
+  {
+    "addr": "0x403e9",
+    "value": "asslist"
+  },
+  {
+    "addr": "0x403ea",
+    "value": "sslist"
+  },
+  {
+    "addr": "0x403eb",
+    "value": "slist"
+  },
+  {
+    "addr": "0x403fd",
+    "value": "addObject:"
+  },
+  {
+    "addr": "0x403fe",
+    "value": "ddObject:"
+  },
+  {
+    "addr": "0x403ff",
+    "value": "dObject:"
+  },
+  {
+    "addr": "0x40400",
+    "value": "Object:"
+  },
+  {
+    "addr": "0x40401",
+    "value": "bject:"
+  },
+  {
+    "addr": "0x40402",
+    "value": "ject:"
+  },
+  {
+    "addr": "0x40410",
+    "value": "__DATA"
+  },
+  {
+    "addr": "0x40411",
+    "value": "_DATA"
+  },
+  {
+    "addr": "0x40425",
+    "value": "S$LKillSwitch"
+  },
+  {
+    "addr": "0x40426",
+    "value": "SLKillSwitch"
+  },
+  {
+    "addr": "0x40427",
+    "value": "LKillSwitch"
+  },
+  {
+    "addr": "0x40428",
+    "value": "KillSwitch"
+  },
+  {
+    "addr": "0x40429",
+    "value": "illSwitch"
+  },
+  {
+    "addr": "0x4042a",
+    "value": "llSwitch"
+  },
+  {
+    "addr": "0x4042b",
+    "value": "lSwitch"
+  },
+  {
+    "addr": "0x4042c",
+    "value": "Switch"
+  },
+  {
+    "addr": "0x4042d",
+    "value": "witch"
+  },
+  {
+    "addr": "0x4043f",
+    "value": "FridaGadget"
+  },
+  {
+    "addr": "0x40440",
+    "value": "ridaGadget"
+  },
+  {
+    "addr": "0x40441",
+    "value": "idaGadget"
+  },
+  {
+    "addr": "0x40442",
+    "value": "daGadget"
+  },
+  {
+    "addr": "0x40443",
+    "value": "aGadget"
+  },
+  {
+    "addr": "0x40444",
+    "value": "Gadget"
+  },
+  {
+    "addr": "0x40445",
+    "value": "adget"
+  },
+  {
+    "addr": "0x40462",
+    "value": "NSMutableSet"
+  },
+  {
+    "addr": "0x40463",
+    "value": "SMutableSet"
+  },
+  {
+    "addr": "0x40464",
+    "value": "MutableSet"
+  },
+  {
+    "addr": "0x40465",
+    "value": "utableSet"
+  },
+  {
+    "addr": "0x40466",
+    "value": "tableSet"
+  },
+  {
+    "addr": "0x40467",
+    "value": "ableSet"
+  },
+  {
+    "addr": "0x40468",
+    "value": "bleSet"
+  },
+  {
+    "addr": "0x40469",
+    "value": "leSet"
+  },
+  {
+    "addr": "0x4047b",
+    "value": "frida-agent"
+  },
+  {
+    "addr": "0x4047c",
+    "value": "rida-agent"
+  },
+  {
+    "addr": "0x4047d",
+    "value": "ida-agent"
+  },
+  {
+    "addr": "0x4047e",
+    "value": "da-agent"
+  },
+  {
+    "addr": "0x4047f",
+    "value": "a-agent"
+  },
+  {
+    "addr": "0x40480",
+    "value": "-agent"
+  },
+  {
+    "addr": "0x40481",
+    "value": "agent"
+  },
+  {
+    "addr": "0x4048f",
+    "value": "hadow"
+  },
+  {
+    "addr": "0x404c0",
+    "value": "stringWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c1",
+    "value": "tringWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c2",
+    "value": "ringWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c3",
+    "value": "ingWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c4",
+    "value": "ngWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c5",
+    "value": "gWithUT¼8String:"
+  },
+  {
+    "addr": "0x404c6",
+    "value": "WithUT¼8String:"
+  },
+  {
+    "addr": "0x404c7",
+    "value": "ithUT¼8String:"
+  },
+  {
+    "addr": "0x404c8",
+    "value": "thUT¼8String:"
+  },
+  {
+    "addr": "0x404c9",
+    "value": "hUT¼8String:"
+  },
+  {
+    "addr": "0x404ca",
+    "value": "UT¼8String:"
+  },
+  {
+    "addr": "0x404cb",
+    "value": "T¼8String:"
+  },
+  {
+    "addr": "0x404cc",
+    "value": "F8String:"
+  },
+  {
+    "addr": "0x404cd",
+    "value": "8String:"
+  },
+  {
+    "addr": "0x404ce",
+    "value": "String:"
+  },
+  {
+    "addr": "0x404cf",
+    "value": "tring:"
+  },
+  {
+    "addr": "0x404d0",
+    "value": "ring:"
+  },
+  {
+    "addr": "0x404e0",
+    "value": "NSStricg"
+  },
+  {
+    "addr": "0x404e1",
+    "value": "SStricg"
+  },
+  {
+    "addr": "0x404e2",
+    "value": "Stricg"
+  },
+  {
+    "addr": "0x404e3",
+    "value": "tricg"
+  },
+  {
+    "addr": "0x410c0",
+    "value": "clicfg_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c1",
+    "value": "licfg_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c2",
+    "value": "icfg_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c3",
+    "value": "cfg_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c4",
+    "value": "fg_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c5",
+    "value": "g_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c6",
+    "value": "_gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c7",
+    "value": "gogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c8",
+    "value": "ogwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410c9",
+    "value": "gwcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410ca",
+    "value": "wcs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410cb",
+    "value": "cs_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410cc",
+    "value": "s_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410cd",
+    "value": "_ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410ce",
+    "value": "ios_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410cf",
+    "value": "os_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d0",
+    "value": "s_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d1",
+    "value": "_runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d2",
+    "value": "runtime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d3",
+    "value": "untime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d4",
+    "value": "ntime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d5",
+    "value": "time_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d6",
+    "value": "ime_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d7",
+    "value": "me_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d8",
+    "value": "e_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410d9",
+    "value": "_sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410da",
+    "value": "sdk_dc_attest_report"
+  },
+  {
+    "addr": "0x410db",
+    "value": "dk_dc_attest_report"
+  },
+  {
+    "addr": "0x410dc",
+    "value": "k_dc_attest_report"
+  },
+  {
+    "addr": "0x410dd",
+    "value": "_dc_attest_report"
+  },
+  {
+    "addr": "0x410de",
+    "value": "dc_attest_report"
+  },
+  {
+    "addr": "0x410df",
+    "value": "c_attest_report"
+  },
+  {
+    "addr": "0x410e0",
+    "value": "_attest_report"
+  },
+  {
+    "addr": "0x410e1",
+    "value": "attest_report"
+  },
+  {
+    "addr": "0x410e2",
+    "value": "ttest_report"
+  },
+  {
+    "addr": "0x410e3",
+    "value": "test_report"
+  },
+  {
+    "addr": "0x410e4",
+    "value": "est_report"
+  },
+  {
+    "addr": "0x410e5",
+    "value": "st_report"
+  },
+  {
+    "addr": "0x410e6",
+    "value": "t_report"
+  },
+  {
+    "addr": "0x410e7",
+    "value": "_report"
+  },
+  {
+    "addr": "0x410e8",
+    "value": "report"
+  },
+  {
+    "addr": "0x410e9",
+    "value": "eport"
+  },
+  {
+    "addr": "0x41131",
+    "value": "licfg_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41132",
+    "value": "icfg_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41133",
+    "value": "cfg_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41134",
+    "value": "fg_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41135",
+    "value": "g_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41136",
+    "value": "_gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41137",
+    "value": "gogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41138",
+    "value": "ogwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41139",
+    "value": "gwcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113a",
+    "value": "wcs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113b",
+    "value": "cs_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113c",
+    "value": "s_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113d",
+    "value": "_ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113e",
+    "value": "ios_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4113f",
+    "value": "os_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41140",
+    "value": "s_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41141",
+    "value": "_runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41142",
+    "value": "runtime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41143",
+    "value": "untime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41144",
+    "value": "ntime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41145",
+    "value": "time_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41146",
+    "value": "ime_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41147",
+    "value": "me_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41148",
+    "value": "e_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x41149",
+    "value": "_sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114a",
+    "value": "sdk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114b",
+    "value": "dk_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114c",
+    "value": "k_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114d",
+    "value": "_dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114e",
+    "value": "dc_dc_report_enable"
+  },
+  {
+    "addr": "0x4114f",
+    "value": "c_dc_report_enable"
+  },
+  {
+    "addr": "0x41150",
+    "value": "_dc_report_enable"
+  },
+  {
+    "addr": "0x41151",
+    "value": "dc_report_enable"
+  },
+  {
+    "addr": "0x41152",
+    "value": "c_report_enable"
+  },
+  {
+    "addr": "0x41153",
+    "value": "_report_enable"
+  },
+  {
+    "addr": "0x41154",
+    "value": "report_enable"
+  },
+  {
+    "addr": "0x41155",
+    "value": "eport_enable"
+  },
+  {
+    "addr": "0x41156",
+    "value": "port_enable"
+  },
+  {
+    "addr": "0x41157",
+    "value": "ort_enable"
+  },
+  {
+    "addr": "0x41158",
+    "value": "rt_enable"
+  },
+  {
+    "addr": "0x41159",
+    "value": "t_enable"
+  },
+  {
+    "addr": "0x4115a",
+    "value": "_enable"
+  },
+  {
+    "addr": "0x4115b",
+    "value": "enable"
+  },
+  {
+    "addr": "0x4115c",
+    "value": "nable"
+  },
+  {
+    "addr": "0x411a0",
+    "value": "clicfg_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a1",
+    "value": "licfg_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a2",
+    "value": "icfg_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a3",
+    "value": "cfg_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a4",
+    "value": "fg_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a5",
+    "value": "g_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a6",
+    "value": "_security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a7",
+    "value": "security_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a8",
+    "value": "ecurity_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411a9",
+    "value": "curity_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411aa",
+    "value": "urity_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411ab",
+    "value": "rity_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411ac",
+    "value": "ity_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411ad",
+    "value": "ty_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411ae",
+    "value": "y_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411af",
+    "value": "_anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b0",
+    "value": "anti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b1",
+    "value": "nti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b2",
+    "value": "ti_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b3",
+    "value": "i_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b4",
+    "value": "_repackage_enab`e"
+  },
+  {
+    "addr": "0x411b5",
+    "value": "repackage_enab`e"
+  },
+  {
+    "addr": "0x411b6",
+    "value": "epackage_enab`e"
+  },
+  {
+    "addr": "0x411b7",
+    "value": "package_enab`e"
+  },
+  {
+    "addr": "0x411b8",
+    "value": "ackage_enab`e"
+  },
+  {
+    "addr": "0x411b9",
+    "value": "ckage_enab`e"
+  },
+  {
+    "addr": "0x411ba",
+    "value": "kage_enab`e"
+  },
+  {
+    "addr": "0x411bb",
+    "value": "age_enab`e"
+  },
+  {
+    "addr": "0x411bc",
+    "value": "ge_enab`e"
+  },
+  {
+    "addr": "0x411bd",
+    "value": "e_enab`e"
+  },
+  {
+    "addr": "0x411be",
+    "value": "_enab`e"
+  },
+  {
+    "addr": "0x411bf",
+    "value": "enab`e"
+  },
+  {
+    "addr": "0x411c0",
+    "value": "nab`e"
+  },
+  {
+    "addr": "0x41210",
+    "value": "clicfg_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41211",
+    "value": "licfg_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41212",
+    "value": "icfg_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41213",
+    "value": "cfg_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41214",
+    "value": "fg_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41215",
+    "value": "g_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41216",
+    "value": "_gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41217",
+    "value": "gogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41218",
+    "value": "ogwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41219",
+    "value": "gwcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121a",
+    "value": "wcs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121b",
+    "value": "cs_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121c",
+    "value": "s_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121d",
+    "value": "_ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121e",
+    "value": "ios_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4121f",
+    "value": "os_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41220",
+    "value": "s_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41221",
+    "value": "_runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41222",
+    "value": "runtime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41223",
+    "value": "untime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41224",
+    "value": "ntime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41225",
+    "value": "time_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41226",
+    "value": "ime_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41227",
+    "value": "me_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41228",
+    "value": "e_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x41229",
+    "value": "_sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4122a",
+    "value": "sd`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4122b",
+    "value": "d`_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4122d",
+    "value": "_main_cert_chain_report"
+  },
+  {
+    "addr": "0x4122e",
+    "value": "main_cert_chain_report"
+  },
+  {
+    "addr": "0x4122f",
+    "value": "ain_cert_chain_report"
+  },
+  {
+    "addr": "0x41230",
+    "value": "in_cert_chain_report"
+  },
+  {
+    "addr": "0x41231",
+    "value": "n_cert_chain_report"
+  },
+  {
+    "addr": "0x41232",
+    "value": "_cert_chain_report"
+  },
+  {
+    "addr": "0x41233",
+    "value": "cert_chain_report"
+  },
+  {
+    "addr": "0x41234",
+    "value": "ert_chain_report"
+  },
+  {
+    "addr": "0x41235",
+    "value": "rt_chain_report"
+  },
+  {
+    "addr": "0x41236",
+    "value": "t_chain_report"
+  },
+  {
+    "addr": "0x41237",
+    "value": "_chain_report"
+  },
+  {
+    "addr": "0x41238",
+    "value": "chain_report"
+  },
+  {
+    "addr": "0x41239",
+    "value": "hain_report"
+  },
+  {
+    "addr": "0x4123a",
+    "value": "ain_report"
+  },
+  {
+    "addr": "0x4123b",
+    "value": "in_report"
+  },
+  {
+    "addr": "0x4123c",
+    "value": "n_report"
+  },
+  {
+    "addr": "0x4123d",
+    "value": "_report"
+  },
+  {
+    "addr": "0x4123e",
+    "value": "report"
+  },
+  {
+    "addr": "0x4123f",
+    "value": "eport"
+  },
+  {
+    "addr": "0x41270",
+    "value": "isEqualToString:"
+  },
+  {
+    "addr": "0x41271",
+    "value": "sEqualToString:"
+  },
+  {
+    "addr": "0x41272",
+    "value": "EqualToString:"
+  },
+  {
+    "addr": "0x41273",
+    "value": "qualToString:"
+  },
+  {
+    "addr": "0x41274",
+    "value": "ualToString:"
+  },
+  {
+    "addr": "0x41275",
+    "value": "alToString:"
+  },
+  {
+    "addr": "0x41276",
+    "value": "lToString:"
+  },
+  {
+    "addr": "0x41277",
+    "value": "ToString:"
+  },
+  {
+    "addr": "0x41278",
+    "value": "oString:"
+  },
+  {
+    "addr": "0x41279",
+    "value": "String:"
+  },
+  {
+    "addr": "0x4127a",
+    "value": "tring:"
+  },
+  {
+    "addr": "0x4127b",
+    "value": "ring:"
+  },
+  {
+    "addr": "0x413f0",
+    "value": "numberWithBool:"
+  },
+  {
+    "addr": "0x413f1",
+    "value": "umberWithBool:"
+  },
+  {
+    "addr": "0x413f2",
+    "value": "mberWithBool:"
+  },
+  {
+    "addr": "0x413f3",
+    "value": "berWithBool:"
+  },
+  {
+    "addr": "0x413f4",
+    "value": "erWithBool:"
+  },
+  {
+    "addr": "0x413f5",
+    "value": "rWithBool:"
+  },
+  {
+    "addr": "0x413f6",
+    "value": "WithBool:"
+  },
+  {
+    "addr": "0x413f7",
+    "value": "ithBool:"
+  },
+  {
+    "addr": "0x413f8",
+    "value": "thBool:"
+  },
+  {
+    "addr": "0x413f9",
+    "value": "hBool:"
+  },
+  {
+    "addr": "0x413fa",
+    "value": "Bool:"
+  },
+  {
+    "addr": "0x4140a",
+    "value": "NSNumber"
+  },
+  {
+    "addr": "0x4140b",
+    "value": "SNumber"
+  },
+  {
+    "addr": "0x4140c",
+    "value": "Number"
+  },
+  {
+    "addr": "0x4140d",
+    "value": "umber"
+  },
+  {
+    "addr": "0x41440",
+    "value": "clicfg_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41441",
+    "value": "licfg_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41442",
+    "value": "icfg_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41443",
+    "value": "cfg_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41444",
+    "value": "fg_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41445",
+    "value": "g_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41446",
+    "value": "_is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41447",
+    "value": "is_enable_cert_verify"
+  },
+  {
+    "addr": "0x41448",
+    "value": "s_enable_cert_verify"
+  },
+  {
+    "addr": "0x41449",
+    "value": "_enable_cert_verify"
+  },
+  {
+    "addr": "0x4144a",
+    "value": "enable_cert_verify"
+  },
+  {
+    "addr": "0x4144b",
+    "value": "nable_cert_verify"
+  },
+  {
+    "addr": "0x4144c",
+    "value": "able_cert_verify"
+  },
+  {
+    "addr": "0x4144d",
+    "value": "ble_cert_verify"
+  },
+  {
+    "addr": "0x4144e",
+    "value": "le_cert_verify"
+  },
+  {
+    "addr": "0x4144f",
+    "value": "e_cert_verify"
+  },
+  {
+    "addr": "0x41450",
+    "value": "_cert_verify"
+  },
+  {
+    "addr": "0x41451",
+    "value": "cert_verify"
+  },
+  {
+    "addr": "0x41452",
+    "value": "ert_verify"
+  },
+  {
+    "addr": "0x41453",
+    "value": "rt_verify"
+  },
+  {
+    "addr": "0x41454",
+    "value": "t_verify"
+  },
+  {
+    "addr": "0x41455",
+    "value": "_verify"
+  },
+  {
+    "addr": "0x41456",
+    "value": "verify"
+  },
+  {
+    "addr": "0x41457",
+    "value": "erify"
+  },
+  {
+    "addr": "0x41480",
+    "value": "isEqualToString:"
+  },
+  {
+    "addr": "0x41481",
+    "value": "sEqualToString:"
+  },
+  {
+    "addr": "0x41482",
+    "value": "EqualToString:"
+  },
+  {
+    "addr": "0x41483",
+    "value": "qualToString:"
+  },
+  {
+    "addr": "0x41484",
+    "value": "ualToString:"
+  },
+  {
+    "addr": "0x41485",
+    "value": "alToString:"
+  },
+  {
+    "addr": "0x41486",
+    "value": "lToString:"
+  },
+  {
+    "addr": "0x41487",
+    "value": "ToString:"
+  },
+  {
+    "addr": "0x41488",
+    "value": "oString:"
+  },
+  {
+    "addr": "0x41489",
+    "value": "String:"
+  },
+  {
+    "addr": "0x4148a",
+    "value": "tring:"
+  },
+  {
+    "addr": "0x4148b",
+    "value": "ring:"
+  },
+  {
+    "addr": "0x41950",
+    "value": "numberWithBool:"
+  },
+  {
+    "addr": "0x41951",
+    "value": "umberWithBool:"
+  },
+  {
+    "addr": "0x41952",
+    "value": "mberWithBool:"
+  },
+  {
+    "addr": "0x41953",
+    "value": "berWithBool:"
+  },
+  {
+    "addr": "0x41954",
+    "value": "erWithBool:"
+  },
+  {
+    "addr": "0x41955",
+    "value": "rWithBool:"
+  },
+  {
+    "addr": "0x41956",
+    "value": "WithBool:"
+  },
+  {
+    "addr": "0x41957",
+    "value": "ithBool:"
+  },
+  {
+    "addr": "0x41958",
+    "value": "thBool:"
+  },
+  {
+    "addr": "0x41959",
+    "value": "hBool:"
+  },
+  {
+    "addr": "0x4195a",
+    "value": "Bool:"
+  },
+  {
+    "addr": "0x4196a",
+    "value": "NSNumber"
+  },
+  {
+    "addr": "0x4196b",
+    "value": "SNumber"
+  },
+  {
+    "addr": "0x4196c",
+    "value": "Number"
+  },
+  {
+    "addr": "0x4196d",
+    "value": "umber"
+  },
+  {
+    "addr": "0x419a0",
+    "value": "cert_chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a1",
+    "value": "ert_chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a2",
+    "value": "rt_chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a3",
+    "value": "t_chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a4",
+    "value": "_chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a5",
+    "value": "chain_upload_enabled"
+  },
+  {
+    "addr": "0x419a6",
+    "value": "hain_upload_enabled"
+  },
+  {
+    "addr": "0x419a7",
+    "value": "ain_upload_enabled"
+  },
+  {
+    "addr": "0x419a8",
+    "value": "in_upload_enabled"
+  },
+  {
+    "addr": "0x419a9",
+    "value": "n_upload_enabled"
+  },
+  {
+    "addr": "0x419aa",
+    "value": "_upload_enabled"
+  },
+  {
+    "addr": "0x419ab",
+    "value": "upload_enabled"
+  },
+  {
+    "addr": "0x419ac",
+    "value": "pload_enabled"
+  },
+  {
+    "addr": "0x419ad",
+    "value": "load_enabled"
+  },
+  {
+    "addr": "0x419ae",
+    "value": "oad_enabled"
+  },
+  {
+    "addr": "0x419af",
+    "value": "ad_enabled"
+  },
+  {
+    "addr": "0x419b0",
+    "value": "d_enabled"
+  },
+  {
+    "addr": "0x419b1",
+    "value": "_enabled"
+  },
+  {
+    "addr": "0x419b2",
+    "value": "enabled"
+  },
+  {
+    "addr": "0x419b3",
+    "value": "nabled"
+  },
+  {
+    "addr": "0x419b4",
+    "value": "abled"
+  },
+  {
+    "addr": "0x419e0",
+    "value": "security_scan_interval"
+  },
+  {
+    "addr": "0x419e1",
+    "value": "ecurity_scan_interval"
+  },
+  {
+    "addr": "0x419e2",
+    "value": "curity_scan_interval"
+  },
+  {
+    "addr": "0x419e3",
+    "value": "urity_scan_interval"
+  },
+  {
+    "addr": "0x419e4",
+    "value": "rity_scan_interval"
+  },
+  {
+    "addr": "0x419e5",
+    "value": "ity_scan_interval"
+  },
+  {
+    "addr": "0x419e6",
+    "value": "ty_scan_interval"
+  },
+  {
+    "addr": "0x419e7",
+    "value": "y_scan_interval"
+  },
+  {
+    "addr": "0x419e8",
+    "value": "_scan_interval"
+  },
+  {
+    "addr": "0x419e9",
+    "value": "scan_interval"
+  },
+  {
+    "addr": "0x419ea",
+    "value": "can_interval"
+  },
+  {
+    "addr": "0x419eb",
+    "value": "an_interval"
+  },
+  {
+    "addr": "0x419ec",
+    "value": "n_interval"
+  },
+  {
+    "addr": "0x419ed",
+    "value": "_interval"
+  },
+  {
+    "addr": "0x419ee",
+    "value": "interval"
+  },
+  {
+    "addr": "0x419ef",
+    "value": "nterval"
+  },
+  {
+    "addr": "0x419f0",
+    "value": "terval"
+  },
+  {
+    "addr": "0x419f1",
+    "value": "erval"
+  },
+  {
+    "addr": "0x41a07",
+    "value": "numberWithInt:"
+  },
+  {
+    "addr": "0x41a08",
+    "value": "umberWithInt:"
+  },
+  {
+    "addr": "0x41a09",
+    "value": "mberWithInt:"
+  },
+  {
+    "addr": "0x41a0a",
+    "value": "berWithInt:"
+  },
+  {
+    "addr": "0x41a0b",
+    "value": "erWithInt:"
+  },
+  {
+    "addr": "0x41a0c",
+    "value": "rWithInt:"
+  },
+  {
+    "addr": "0x41a0d",
+    "value": "WithInt:"
+  },
+  {
+    "addr": "0x41a0e",
+    "value": "ithInt:"
+  },
+  {
+    "addr": "0x41a0f",
+    "value": "thInt:"
+  },
+  {
+    "addr": "0x41a10",
+    "value": "hInt:"
+  },
+  {
+    "addr": "0x41a40",
+    "value": "risk_control_level"
+  },
+  {
+    "addr": "0x41a41",
+    "value": "isk_control_level"
+  },
+  {
+    "addr": "0x41a42",
+    "value": "sk_control_level"
+  },
+  {
+    "addr": "0x41a43",
+    "value": "k_control_level"
+  },
+  {
+    "addr": "0x41a44",
+    "value": "_control_level"
+  },
+  {
+    "addr": "0x41a45",
+    "value": "control_level"
+  },
+  {
+    "addr": "0x41a46",
+    "value": "ontrol_level"
+  },
+  {
+    "addr": "0x41a47",
+    "value": "ntrol_level"
+  },
+  {
+    "addr": "0x41a48",
+    "value": "trol_level"
+  },
+  {
+    "addr": "0x41a49",
+    "value": "rol_level"
+  },
+  {
+    "addr": "0x41a4a",
+    "value": "ol_level"
+  },
+  {
+    "addr": "0x41a4b",
+    "value": "l_level"
+  },
+  {
+    "addr": "0x41a4c",
+    "value": "_level"
+  },
+  {
+    "addr": "0x41a4d",
+    "value": "level"
+  },
+  {
+    "addr": "0x41a5c",
+    "value": "NSNumber"
+  },
+  {
+    "addr": "0x41a5d",
+    "value": "SNumber"
+  },
+  {
+    "addr": "0x41a5e",
+    "value": "Number"
+  },
+  {
+    "addr": "0x41a5f",
+    "value": "umber"
+  },
+  {
+    "addr": "0x41a91",
+    "value": "sEqualToString:"
+  },
+  {
+    "addr": "0x41a92",
+    "value": "EqualToString:"
+  },
+  {
+    "addr": "0x41a93",
+    "value": "qualToString:"
+  },
+  {
+    "addr": "0x41a94",
+    "value": "ualToString:"
+  },
+  {
+    "addr": "0x41a95",
+    "value": "alToString:"
+  },
+  {
+    "addr": "0x41a96",
+    "value": "lToString:"
+  },
+  {
+    "addr": "0x41a97",
+    "value": "ToString:"
+  },
+  {
+    "addr": "0x41a98",
+    "value": "oString:"
+  },
+  {
+    "addr": "0x41a99",
+    "value": "String:"
+  },
+  {
+    "addr": "0x41a9a",
+    "value": "tring:"
+  },
+  {
+    "addr": "0x41a9b",
+    "value": "ring:"
+  },
+  {
+    "addr": "0x42003",
+    "value": "èêÊü×Rk°^{óXL±"
+  },
+  {
+    "addr": "0x42004",
+    "value": "êÊü×Rk°^{óXL±"
+  },
+  {
+    "addr": "0x42005",
+    "value": "Êü×Rk°^{óXL±"
+  },
+  {
+    "addr": "0x42006",
+    "value": "ü×Rk°^{óXL±"
+  }
+]

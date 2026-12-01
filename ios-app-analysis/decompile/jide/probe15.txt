@@ -1,0 +1,15 @@
+
+########## 0x28c70.c  (2265 lines)
+ 1050 | iVar4 = _dladdr(param_3,puVar19 + -0x20);
+ 1785 | uVar5 = _sel_registerName(&DAT_00041856);
+
+########## 0x27824.c  (1472 lines)
+
+########## 0xb50c.c  (745 lines)
+  702 | iVar3 = _dladdr(param_1,puVar4 + -0x20);
+
+########## 0x1df6c.c  (303 lines)
+  293 | uVar1 = _sel_registerName(&DAT_00041270);
+
+########## 0x2df74.c  (252 lines)
+  216 | _sel_registerName(&DAT_00041a90);
