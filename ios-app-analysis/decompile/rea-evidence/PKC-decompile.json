@@ -1,0 +1,165 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_0be5d7b9139ded932158d00969b264bd02132587742fd67405c781a5767f518e\",\"subject\":{\"name\":\"PKCWeChatTools.dylib\",\"digest\":{\"sha256\":\"b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6\"},\"local_path\":\"/workspace/plugin-analysis/PKC/Library/MobileSubstrate/DynamicLibraries/PKCWeChatTools.dylib\",\"format\":\"mach-o\",\"architecture\":\"arm64\"},\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"analysis_profile\":{\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"parameters\":{\"upstream_analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"mach-o\",\"architecture\":\"arm64\",\"available_architectures\":[\"arm64\"],\"import_mode\":\"ephemeral-source-immutable\",\"annotation_policy\":\"atomic-function-entry-metadata-v1\",\"load_image_observations\":\"source-mappings-entry-context-v2\",\"function_body_evidence\":\"complete-inclusive-ranges-v1\",\"function_references\":\"complete-body-and-entry-reference-manager-v2\",\"call_relationship_coverage\":\"function-body-call-coverage-v5\",\"function_dossier_coverage\":\"observed-facets-and-call-relationships-v1\",\"string_inventory_evidence\":\"defined-data-coverage-v1\",\"location_resolution\":\"explicit-address-exact-entry-symbol-first-v3\",\"procedure_file_offset_resolution\":\"address-first-unique-target-source-mapping-v2\",\"instruction_flow_evidence\":\"decoded-return-pcode-v1\",\"instruction_references\":\"exact-address-incoming-without-synthetic-entry-v2\",\"function_boundary_observations\":\"ghidra-function-boundary-limitations-v4\",\"no_return_repair\":\"returning-imports-decoded-return-v2\",\"process_launch\":\"inspected-jvm-launch-support-v1\",\"jump_table_evidence\":\"typed-case-default-blocks-v1\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default\",\"function_coordinate_context\":{\"kind\":\"native-function-coordinate-context-v1\",\"selected_image\":null,\"mapping_sha256\":\"55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198\"}},\"digest\":\"066f9d6c56d7a436e2061afaa7f68aa9085572cd83e3172cf52ecd30a6101bae\"},\"source_limitations\":\"provider-operation-caveats-v1\",\"workflow_revision\":3},\"digest\":\"2da415dae22cb9f94f647afe086dce72eec940ee7b793bc35fa71755e618bdb0\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"batch_decompile\",\"parameters\":{\"addresses\":[\"0x16d83c\",\"0x166874\",\"0x1ab600\"]},\"raw_result\":null,\"normalized_result\":{\"items\":[{\"address\":\"0x16d83c\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x16d83c\",\"name\":\"_logos_method$_ungrouped$BaseMsgContentViewController$initToolView\"},\"status\":\"ok\",\"pseudocode\":\"\\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\\n   _objc_retain_fixup */\\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\\n/* _logos_method$_ungrouped$BaseMsgContentViewController$initToolView(BaseMsgContentViewController*,\\n   objc_selector*) */\\n\\nvoid _logos_method__ungrouped_BaseMsgContentViewController_initToolView\\n               (BaseMsgContentViewController *param_1,objc_selector *param_2)\\n\\n{\\n  ID IVar1;\\n  ID IVar2;\\n  ID IVar3;\\n  undefined8 uVar4;\\n  ulong uVar5;\\n  ID IVar6;\\n  long lVar7;\\n  ID IVar8;\\n  undefined8 local_130;\\n  long lStack_128;\\n  long *local_120;\\n  undefined8 uStack_118;\\n  undefined8 local_110;\\n  undefined8 uStack_108;\\n  undefined8 uStack_100;\\n  undefined8 uStack_f8;\\n  undefined1 auStack_e8 [128];\\n  long local_68;\\n  \\n  local_68 = *(long *)PTR____stack_chk_guard_00350258;\\n  (*_logos_orig__ungrouped_BaseMsgContentViewController_initToolView)();\\n  IVar1 = SMSymoslemzufqzhnyqwntilgus::sharedConfig((ID)&objc::class_t::SMSymoslemzufqzhnyqwntilgus)\\n  ;\\n  IVar1 = SMSymoslemzufqzhnyqwntilgus::pkcConfig(IVar1);\\n  IVar1 = objc_stub::objectForKey_(IVar1,&cf_pkcCmdEnable);\\n  if (IVar1 != 0) {\\n    IVar1 = objc_stub::toolView((ID)param_1);\\n    IVar1 = objc_stub::expressionButton(IVar1);\\n    uStack_108 = 0;\\n    local_110 = 0;\\n    uStack_f8 = 0;\\n    uStack_100 = 0;\\n    lStack_128 = 0;\\n    local_130 = 0;\\n    uStack_118 = 0;\\n    local_120 = (long *)0x0;\\n    IVar2 = objc_stub::gestureRecognizers(IVar1);\\n    IVar3 = objc_stub::countByEnumeratingWithState_objects_count_(IVar2,&local_130,auStack_e8,0x10);\\n    if (IVar3 != 0) {\\n      lVar7 = *local_120;\\n      do {\\n        IVar8 = 0;\\n        do {\\n          if (*local_120 != lVar7) {\\n            _objc_enumerationMutation(IVar2);\\n          }\\n          IVar6 = *(ID *)(lStack_128 + IVar8 * 8);\\n          uVar4 = _objc_opt_class(&_OBJC_CLASS___UILongPressGestureRecognizer);\\n          uVar5 = _objc_opt_isKindOfClass(IVar6,uVar4);\\n          if ((uVar5 & 1) != 0) {\\n            IVar6 = objc_stub::view(IVar6);\\n            IVar6 = objc_stub::isEqual_(IVar6,IVar1);\\n            if ((IVar6 & 1) != 0) goto LAB_0016da14;\\n          }\\n          IVar8 = IVar8 + 1;\\n        } while (IVar3 != IVar8);\\n        IVar3 = objc_stub::countByEnumeratingWithState_objects_count_\\n                          (IVar2,&local_130,auStack_e8,0x10);\\n      } while (IVar3 != 0);\\n    }\\n    IVar2 = _objc_alloc(&_OBJC_CLASS___UILongPressGestureRecognizer);\\n    IVar2 = UILongPressGestureRecognizer::initWithTarget_action_\\n                      (IVar2,param_1,\\\"handleLongPressForPKC:\\\");\\n    objc_stub::addGestureRecognizer_(IVar1,IVar2);\\n  }\\nLAB_0016da14:\\n  if (*(long *)PTR____stack_chk_guard_00350258 != local_68) {\\n                    /* WARNING: Subroutine does not return */\\n    ___stack_chk_fail(0);\\n  }\\n  return;\\n}\\n\\n\"},{\"address\":\"0x166874\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x166874\",\"name\":\"_logos_method$_ungrouped$NewSettingViewController$reloadTableData\"},\"status\":\"ok\",\"pseudocode\":\"\\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\\n   _objc_retain_fixup */\\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\\n/* WARNING: Function: _objc_retain replaced with injection: _objc_retain_fixup */\\n/* _logos_method$_ungrouped$NewSettingViewController$reloadTableData(NewSettingViewController*,\\n   objc_selector*) */\\n\\nlong _logos_method__ungrouped_NewSettingViewController_reloadTableData\\n               (NewSettingViewController *param_1,objc_selector *param_2)\\n\\n{\\n  bool bVar1;\\n  ID IVar2;\\n  long lVar3;\\n  undefined8 uVar4;\\n  ID IVar5;\\n  ID IVar6;\\n  ID IVar7;\\n  undefined8 in_x6;\\n  undefined8 in_x7;\\n  cfstringStruct *pcVar8;\\n  \\n  (*_logos_orig__ungrouped_NewSettingViewController_reloadTableData)();\\n  IVar2 = EXXjxe::pkc((ID)&objc::class_t::EXXjxe);\\n  bVar1 = EXXjxe::szTag(IVar2);\\n  lVar3 = 0;\\n  if (((bVar1 & 1) == 0) && (lVar3 = _NSClassFromString(&cf_WCPluginsMgr), lVar3 == 0)) {\\n    IVar2 = SMSymoslemzufqzhnyqwntilgus::sharedConfig\\n                      ((ID)&objc::class_t::SMSymoslemzufqzhnyqwntilgus);\\n    IVar2 = SMSymoslemzufqzhnyqwntilgus::pkcConfig(IVar2);\\n    IVar2 = objc_stub::objectForKey_(IVar2,&cf_PKCSettingShow);\\n    lVar3 = 0;\\n    if (IVar2 == 0) {\\n      IVar2 = objc_stub::view((ID)param_1);\\n      objc_stub::layoutIfNeeded(IVar2);\\n      uVar4 = _object_getClass(param_1);\\n      _class_getInstanceVariable(uVar4,\\\"m_tableViewMgr\\\");\\n      lVar3 = _ivar_getOffset();\\n      IVar2 = *(ID *)(param_1 + lVar3);\\n      if (_logos_static_class_lookup$WCTableViewSectionManager()::_klass == 0) {\\n        _logos_static_class_lookup$WCTableViewSectionManager()::_klass =\\n             _objc_getClass(\\\"WCTableViewSectionManager\\\");\\n      }\\n      IVar5 = _objc_retainAutorelease();\\n      IVar5 = objc_stub::sectionInfoDefaut(IVar5);\\n      if (_logos_static_class_lookup$WCTableViewCellManager()::_klass == 0) {\\n        _logos_static_class_lookup$WCTableViewCellManager()::_klass =\\n             _objc_getClass(\\\"WCTableViewCellManager\\\");\\n      }\\n      IVar7 = _logos_static_class_lookup$WCTableViewCellManager()::_klass;\\n      _objc_retainAutorelease(_logos_static_class_lookup$WCTableViewCellManager()::_klass);\\n      pcVar8 = &cf_0_9_9_Beta2;\\n      IVar6 = NSString::stringWithFormat_((ID)&_OBJC_CLASS___NSString,&cf___);\\n      IVar7 = objc_stub::normalCellForSel_target_title_rightValue_\\n                        (IVar7,\\\"setting_pkc\\\",param_1,&cf_PKC,IVar6,in_x6,in_x7,pcVar8);\\n      objc_stub::addCell_(IVar5,IVar7);\\n      objc_stub::insertSection_At_(IVar2,IVar5,0);\\n      IVar2 = objc_stub::getTableView(IVar2);\\n      objc_stub::reloadData(IVar2);\\n      IVar2 = EXXjxe::pkc((ID)&objc::class_t::EXXjxe);\\n      EXXjxe::setSzTag2_(IVar2,1);\\n      return 0;\\n    }\\n  }\\n  return lVar3;\\n}\\n\\n\"},{\"address\":\"0x1ab600\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x1ab5cc\",\"name\":\"KBFbtjwtuahcoprkpixkf::md5:\"},\"status\":\"ok\",\"pseudocode\":\"\\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\\n   _objc_retain_fixup */\\n/* WARNING: Function: _objc_autoreleaseReturnValue replaced with injection: _objc_retain_fixup */\\n/* Function Stack Size: 0x18 bytes */\\n\\nID KBFbtjwtuahcoprkpixkf::md5_(ID param_1,SEL param_2,ID param_3)\\n\\n{\\n  ID IVar1;\\n  char *data;\\n  size_t sVar2;\\n  long lVar3;\\n  uchar local_48 [16];\\n  long local_38;\\n  \\n  local_38 = *(long *)PTR____stack_chk_guard_00350258;\\n  IVar1 = _objc_retainAutorelease(param_3);\\n  data = (char *)objc_stub::UTF8String(IVar1);\\n  sVar2 = _strlen(data);\\n  _CC_MD5(data,(CC_LONG)sVar2,local_48);\\n  IVar1 = NSMutableString::stringWithCapacity_((ID)&_OBJC_CLASS___NSMutableString,0x20);\\n  lVar3 = 0;\\n  do {\\n    NSMutableString::appendFormat_(IVar1,&cf__02x);\\n    lVar3 = lVar3 + 1;\\n  } while (lVar3 != 0x10);\\n  if (*(long *)PTR____stack_chk_guard_00350258 == local_38) {\\n    return IVar1;\\n  }\\n                    /* WARNING: Subroutine does not return */\\n  ___stack_chk_fail();\\n}\\n\\n\"}],\"total\":3,\"succeeded\":3,\"failed\":0},\"confidence\":\"derived\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Derived by an REA composed workflow.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.\",\"Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: External functions and functions without an analyzable body return null; other decompiler failures remain explicit.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x166adc to 0x298ca0 _objc_release (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x16da4c to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x1ab68c to 0x298bbc _objc_autoreleaseReturnValue (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x1ab690 to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"address\",\"address\":\"0x16d83c\"},{\"kind\":\"address\",\"address\":\"0x166874\"},{\"kind\":\"address\",\"address\":\"0x1ab5cc\"}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_0be5d7b9139ded932158d00969b264bd02132587742fd67405c781a5767f518e",
+    "subject": {
+      "name": "PKCWeChatTools.dylib",
+      "digest": {
+        "sha256": "b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6"
+      },
+      "local_path": "/workspace/plugin-analysis/PKC/Library/MobileSubstrate/DynamicLibraries/PKCWeChatTools.dylib",
+      "format": "mach-o",
+      "architecture": "arm64"
+    },
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "rea-workflow",
+        "name": "REA composed investigation workflow",
+        "version": "1"
+      },
+      "parameters": {
+        "upstream_analysis_profile": {
+          "provider": {
+            "id": "ghidra",
+            "name": "Ghidra",
+            "version": "12.1.4"
+          },
+          "parameters": {
+            "target_kind": "executable",
+            "target_format": "mach-o",
+            "architecture": "arm64",
+            "available_architectures": [
+              "arm64"
+            ],
+            "import_mode": "ephemeral-source-immutable",
+            "annotation_policy": "atomic-function-entry-metadata-v1",
+            "load_image_observations": "source-mappings-entry-context-v2",
+            "function_body_evidence": "complete-inclusive-ranges-v1",
+            "function_references": "complete-body-and-entry-reference-manager-v2",
+            "call_relationship_coverage": "function-body-call-coverage-v5",
+            "function_dossier_coverage": "observed-facets-and-call-relationships-v1",
+            "string_inventory_evidence": "defined-data-coverage-v1",
+            "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+            "procedure_file_offset_resolution": "address-first-unique-target-source-mapping-v2",
+            "instruction_flow_evidence": "decoded-return-pcode-v1",
+            "instruction_references": "exact-address-incoming-without-synthetic-entry-v2",
+            "function_boundary_observations": "ghidra-function-boundary-limitations-v4",
+            "no_return_repair": "returning-imports-decoded-return-v2",
+            "process_launch": "inspected-jvm-launch-support-v1",
+            "jump_table_evidence": "typed-case-default-blocks-v1",
+            "decompiler_jump_loads": true,
+            "loader": "auto-from-header",
+            "language_id": "auto-from-header",
+            "compiler_spec_id": "auto-default",
+            "analyzer_preset": "ghidra-default",
+            "function_coordinate_context": {
+              "kind": "native-function-coordinate-context-v1",
+              "selected_image": null,
+              "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+            }
+          },
+          "digest": "066f9d6c56d7a436e2061afaa7f68aa9085572cd83e3172cf52ecd30a6101bae"
+        },
+        "source_limitations": "provider-operation-caveats-v1",
+        "workflow_revision": 3
+      },
+      "digest": "2da415dae22cb9f94f647afe086dce72eec940ee7b793bc35fa71755e618bdb0"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "batch_decompile",
+    "parameters": {
+      "addresses": [
+        "0x16d83c",
+        "0x166874",
+        "0x1ab600"
+      ]
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "items": [
+        {
+          "address": "0x16d83c",
+          "procedure": {
+            "status": "resolved",
+            "address": "0x16d83c",
+            "name": "_logos_method$_ungrouped$BaseMsgContentViewController$initToolView"
+          },
+          "status": "ok",
+          "pseudocode": "\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\n   _objc_retain_fixup */\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\n/* _logos_method$_ungrouped$BaseMsgContentViewController$initToolView(BaseMsgContentViewController*,\n   objc_selector*) */\n\nvoid _logos_method__ungrouped_BaseMsgContentViewController_initToolView\n               (BaseMsgContentViewController *param_1,objc_selector *param_2)\n\n{\n  ID IVar1;\n  ID IVar2;\n  ID IVar3;\n  undefined8 uVar4;\n  ulong uVar5;\n  ID IVar6;\n  long lVar7;\n  ID IVar8;\n  undefined8 local_130;\n  long lStack_128;\n  long *local_120;\n  undefined8 uStack_118;\n  undefined8 local_110;\n  undefined8 uStack_108;\n  undefined8 uStack_100;\n  undefined8 uStack_f8;\n  undefined1 auStack_e8 [128];\n  long local_68;\n  \n  local_68 = *(long *)PTR____stack_chk_guard_00350258;\n  (*_logos_orig__ungrouped_BaseMsgContentViewController_initToolView)();\n  IVar1 = SMSymoslemzufqzhnyqwntilgus::sharedConfig((ID)&objc::class_t::SMSymoslemzufqzhnyqwntilgus)\n  ;\n  IVar1 = SMSymoslemzufqzhnyqwntilgus::pkcConfig(IVar1);\n  IVar1 = objc_stub::objectForKey_(IVar1,&cf_pkcCmdEnable);\n  if (IVar1 != 0) {\n    IVar1 = objc_stub::toolView((ID)param_1);\n    IVar1 = objc_stub::expressionButton(IVar1);\n    uStack_108 = 0;\n    local_110 = 0;\n    uStack_f8 = 0;\n    uStack_100 = 0;\n    lStack_128 = 0;\n    local_130 = 0;\n    uStack_118 = 0;\n    local_120 = (long *)0x0;\n    IVar2 = objc_stub::gestureRecognizers(IVar1);\n    IVar3 = objc_stub::countByEnumeratingWithState_objects_count_(IVar2,&local_130,auStack_e8,0x10);\n    if (IVar3 != 0) {\n      lVar7 = *local_120;\n      do {\n        IVar8 = 0;\n        do {\n          if (*local_120 != lVar7) {\n            _objc_enumerationMutation(IVar2);\n          }\n          IVar6 = *(ID *)(lStack_128 + IVar8 * 8);\n          uVar4 = _objc_opt_class(&_OBJC_CLASS___UILongPressGestureRecognizer);\n          uVar5 = _objc_opt_isKindOfClass(IVar6,uVar4);\n          if ((uVar5 & 1) != 0) {\n            IVar6 = objc_stub::view(IVar6);\n            IVar6 = objc_stub::isEqual_(IVar6,IVar1);\n            if ((IVar6 & 1) != 0) goto LAB_0016da14;\n          }\n          IVar8 = IVar8 + 1;\n        } while (IVar3 != IVar8);\n        IVar3 = objc_stub::countByEnumeratingWithState_objects_count_\n                          (IVar2,&local_130,auStack_e8,0x10);\n      } while (IVar3 != 0);\n    }\n    IVar2 = _objc_alloc(&_OBJC_CLASS___UILongPressGestureRecognizer);\n    IVar2 = UILongPressGestureRecognizer::initWithTarget_action_\n                      (IVar2,param_1,\"handleLongPressForPKC:\");\n    objc_stub::addGestureRecognizer_(IVar1,IVar2);\n  }\nLAB_0016da14:\n  if (*(long *)PTR____stack_chk_guard_00350258 != local_68) {\n                    /* WARNING: Subroutine does not return */\n    ___stack_chk_fail(0);\n  }\n  return;\n}\n\n"
+        },
+        {
+          "address": "0x166874",
+          "procedure": {
+            "status": "resolved",
+            "address": "0x166874",
+            "name": "_logos_method$_ungrouped$NewSettingViewController$reloadTableData"
+          },
+          "status": "ok",
+          "pseudocode": "\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\n   _objc_retain_fixup */\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\n/* WARNING: Function: _objc_retain replaced with injection: _objc_retain_fixup */\n/* _logos_method$_ungrouped$NewSettingViewController$reloadTableData(NewSettingViewController*,\n   objc_selector*) */\n\nlong _logos_method__ungrouped_NewSettingViewController_reloadTableData\n               (NewSettingViewController *param_1,objc_selector *param_2)\n\n{\n  bool bVar1;\n  ID IVar2;\n  long lVar3;\n  undefined8 uVar4;\n  ID IVar5;\n  ID IVar6;\n  ID IVar7;\n  undefined8 in_x6;\n  undefined8 in_x7;\n  cfstringStruct *pcVar8;\n  \n  (*_logos_orig__ungrouped_NewSettingViewController_reloadTableData)();\n  IVar2 = EXXjxe::pkc((ID)&objc::class_t::EXXjxe);\n  bVar1 = EXXjxe::szTag(IVar2);\n  lVar3 = 0;\n  if (((bVar1 & 1) == 0) && (lVar3 = _NSClassFromString(&cf_WCPluginsMgr), lVar3 == 0)) {\n    IVar2 = SMSymoslemzufqzhnyqwntilgus::sharedConfig\n                      ((ID)&objc::class_t::SMSymoslemzufqzhnyqwntilgus);\n    IVar2 = SMSymoslemzufqzhnyqwntilgus::pkcConfig(IVar2);\n    IVar2 = objc_stub::objectForKey_(IVar2,&cf_PKCSettingShow);\n    lVar3 = 0;\n    if (IVar2 == 0) {\n      IVar2 = objc_stub::view((ID)param_1);\n      objc_stub::layoutIfNeeded(IVar2);\n      uVar4 = _object_getClass(param_1);\n      _class_getInstanceVariable(uVar4,\"m_tableViewMgr\");\n      lVar3 = _ivar_getOffset();\n      IVar2 = *(ID *)(param_1 + lVar3);\n      if (_logos_static_class_lookup$WCTableViewSectionManager()::_klass == 0) {\n        _logos_static_class_lookup$WCTableViewSectionManager()::_klass =\n             _objc_getClass(\"WCTableViewSectionManager\");\n      }\n      IVar5 = _objc_retainAutorelease();\n      IVar5 = objc_stub::sectionInfoDefaut(IVar5);\n      if (_logos_static_class_lookup$WCTableViewCellManager()::_klass == 0) {\n        _logos_static_class_lookup$WCTableViewCellManager()::_klass =\n             _objc_getClass(\"WCTableViewCellManager\");\n      }\n      IVar7 = _logos_static_class_lookup$WCTableViewCellManager()::_klass;\n      _objc_retainAutorelease(_logos_static_class_lookup$WCTableViewCellManager()::_klass);\n      pcVar8 = &cf_0_9_9_Beta2;\n      IVar6 = NSString::stringWithFormat_((ID)&_OBJC_CLASS___NSString,&cf___);\n      IVar7 = objc_stub::normalCellForSel_target_title_rightValue_\n                        (IVar7,\"setting_pkc\",param_1,&cf_PKC,IVar6,in_x6,in_x7,pcVar8);\n      objc_stub::addCell_(IVar5,IVar7);\n      objc_stub::insertSection_At_(IVar2,IVar5,0);\n      IVar2 = objc_stub::getTableView(IVar2);\n      objc_stub::reloadData(IVar2);\n      IVar2 = EXXjxe::pkc((ID)&objc::class_t::EXXjxe);\n      EXXjxe::setSzTag2_(IVar2,1);\n      return 0;\n    }\n  }\n  return lVar3;\n}\n\n"
+        },
+        {
+          "address": "0x1ab600",
+          "procedure": {
+            "status": "resolved",
+            "address": "0x1ab5cc",
+            "name": "KBFbtjwtuahcoprkpixkf::md5:"
+          },
+          "status": "ok",
+          "pseudocode": "\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\n   _objc_retain_fixup */\n/* WARNING: Function: _objc_autoreleaseReturnValue replaced with injection: _objc_retain_fixup */\n/* Function Stack Size: 0x18 bytes */\n\nID KBFbtjwtuahcoprkpixkf::md5_(ID param_1,SEL param_2,ID param_3)\n\n{\n  ID IVar1;\n  char *data;\n  size_t sVar2;\n  long lVar3;\n  uchar local_48 [16];\n  long local_38;\n  \n  local_38 = *(long *)PTR____stack_chk_guard_00350258;\n  IVar1 = _objc_retainAutorelease(param_3);\n  data = (char *)objc_stub::UTF8String(IVar1);\n  sVar2 = _strlen(data);\n  _CC_MD5(data,(CC_LONG)sVar2,local_48);\n  IVar1 = NSMutableString::stringWithCapacity_((ID)&_OBJC_CLASS___NSMutableString,0x20);\n  lVar3 = 0;\n  do {\n    NSMutableString::appendFormat_(IVar1,&cf__02x);\n    lVar3 = lVar3 + 1;\n  } while (lVar3 != 0x10);\n  if (*(long *)PTR____stack_chk_guard_00350258 == local_38) {\n    return IVar1;\n  }\n                    /* WARNING: Subroutine does not return */\n  ___stack_chk_fail();\n}\n\n"
+        }
+      ],
+      "total": 3,
+      "succeeded": 3,
+      "failed": 0
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x166adc to 0x298ca0 _objc_release (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x16da4c to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x1ab68c to 0x298bbc _objc_autoreleaseReturnValue (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x1ab690 to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "address",
+        "address": "0x16d83c"
+      },
+      {
+        "kind": "address",
+        "address": "0x166874"
+      },
+      {
+        "kind": "address",
+        "address": "0x1ab5cc"
+      }
+    ],
+    "evidence_links": []
+  }
+}

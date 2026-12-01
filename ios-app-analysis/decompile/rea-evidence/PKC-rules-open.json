@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"/workspace/plugin-analysis/PKC/Library/MobileSubstrate/DynamicLibraries/PKCWeChatTools.dylib\",\"format\":\"mach-o\",\"kind\":\"executable\",\"sha256\":\"b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6\",\"architecture\":\"arm64\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "/workspace/plugin-analysis/PKC/Library/MobileSubstrate/DynamicLibraries/PKCWeChatTools.dylib",
+      "format": "mach-o",
+      "kind": "executable",
+      "sha256": "b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6",
+      "architecture": "arm64"
+    }
+  }
+}

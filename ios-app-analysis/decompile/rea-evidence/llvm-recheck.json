@@ -1,0 +1,18 @@
+{
+  "disassembly": {
+    "matches_previous_except_path_header": true,
+    "normalized_sha256": "696a7f45c8d967751e2a64b8ea41010e757be84160d1bb6a54387d9d5af8dcff"
+  },
+  "objc": {
+    "matches_previous_except_path_header": true,
+    "normalized_sha256": "ef1460f439e3b4d2dd425ff89968eab3c181bafd513e38c8e926533f173495c5"
+  },
+  "headers": {
+    "matches_previous_except_path_header": true,
+    "normalized_sha256": "4512e1acbc4d38ce839e0e4f4eafce9cf7f5ba480d1ab6caa84da2832855492b"
+  },
+  "dependencies": {
+    "matches_previous_except_path_header": true,
+    "normalized_sha256": "a5f9b5ac6ffbb3af72084abfa82ac41c55941136422e167b8add4fe4ebdea113"
+  }
+}

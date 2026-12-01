@@ -1,0 +1,54 @@
+{
+  "CBaseContact": {
+    "instance:m_nsAliasName": {
+      "types": "@16@0:8",
+      "imp": "0x101068d94"
+    },
+    "instance:m_nsHeadImgUrl": {
+      "types": "@16@0:8",
+      "imp": "0x101068e68"
+    }
+  },
+  "CContact": {
+    "instance:m_ChatRoomData": {
+      "types": "@16@0:8",
+      "imp": "0x10106b3d0"
+    },
+    "instance:m_nsNickName": {
+      "types": "@16@0:8",
+      "imp": "0x10106bbbc"
+    },
+    "instance:getChatRoomMemberDisplayName:": {
+      "types": "@24@0:8@16",
+      "imp": "0x101071164"
+    },
+    "instance:getUsernameForDisplayName:": {
+      "types": "@24@0:8@16",
+      "imp": "0x1010712f4"
+    },
+    "class:getChatRoomMember:": {
+      "types": "@24@0:8@16",
+      "imp": "0x101073f18"
+    }
+  },
+  "ChatRoomData": {
+    "instance:getInviterNameForUsername:": {
+      "types": "@24@0:8@16",
+      "imp": "0x100f7ada4"
+    },
+    "instance:getAddChatRoomSceneForUsername:": {
+      "types": "I24@0:8@16",
+      "imp": "0x100f7aed8"
+    }
+  },
+  "MMHeadImageMgr": {
+    "instance:getHeadImage:withCategory:": {
+      "types": "@28@0:8@16C24",
+      "imp": "0x103dd3578"
+    },
+    "instance:isHeadImgExistInLocal:": {
+      "types": "B24@0:8@16",
+      "imp": "0x103dd3980"
+    }
+  }
+}

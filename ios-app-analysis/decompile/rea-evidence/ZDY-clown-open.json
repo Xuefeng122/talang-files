@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"error\":{\"code\":\"target_unavailable\",\"category\":\"unavailable\",\"message\":\"Cannot open artifact: target does not exist or a path component is not a directory: ENOENT: no such file or directory, access '/tmp/codex-remote-attachments/01a19276-6025-7526-bc6b-0c3fb94160a2/689BDD2B-893B-4C5D-A659-028E9E8B2461/1-ZDY_v1.3.8.dylib'. Check that the path exists, is readable, and points to a supported file.\",\"retryable\":false,\"remediation\":{\"action\":\"Cannot open artifact: target does not exist or a path component is not a directory: ENOENT: no such file or directory, access '/tmp/codex-remote-attachments/01a19276-6025-7526-bc6b-0c3fb94160a2/689BDD2B-893B-4C5D-A659-028E9E8B2461/1-ZDY_v1.3.8.dylib'. Check that the path exists, is readable, and points to a supported file.\"},\"details\":{\"path\":\"/tmp/codex-remote-attachments/01a19276-6025-7526-bc6b-0c3fb94160a2/689BDD2B-893B-4C5D-A659-028E9E8B2461/1-ZDY_v1.3.8.dylib\",\"reason\":\"target does not exist or a path component is not a directory: ENOENT: no such file or directory, access '/tmp/codex-remote-attachments/01a19276-6025-7526-bc6b-0c3fb94160a2/689BDD2B-893B-4C5D-A659-028E9E8B2461/1-ZDY_v1.3.8.dylib'\"}}}"
+    }
+  ],
+  "isError": true
+}

@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"/workspace/plugin-analysis/samples/35d026485565aca0b4b9f5d154e8767c5bd928cb94a5f0cee52c68be82472ce5/extracted/var/jb/Library/MobileSubstrate/DynamicLibraries/voices.dylib\",\"format\":\"mach-o\",\"kind\":\"executable\",\"sha256\":\"7c2cef8444d33d8042b6c6096106945cb14fb633a056e23bc57d863bab95046a\",\"architecture\":\"arm64\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "/workspace/plugin-analysis/samples/35d026485565aca0b4b9f5d154e8767c5bd928cb94a5f0cee52c68be82472ce5/extracted/var/jb/Library/MobileSubstrate/DynamicLibraries/voices.dylib",
+      "format": "mach-o",
+      "kind": "executable",
+      "sha256": "7c2cef8444d33d8042b6c6096106945cb14fb633a056e23bc57d863bab95046a",
+      "architecture": "arm64"
+    }
+  }
+}

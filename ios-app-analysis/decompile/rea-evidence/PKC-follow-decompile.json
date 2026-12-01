@@ -1,0 +1,153 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_ce63efca667a2f76e6073655830d0dadfabec5a3a5ea1b5ec676baa73a2cba62\",\"subject\":{\"name\":\"PKCWeChatTools.dylib\",\"digest\":{\"sha256\":\"b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6\"},\"local_path\":\"/workspace/plugin-analysis/samples/b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6/PKCWeChatTools.dylib\",\"format\":\"mach-o\",\"architecture\":\"arm64\"},\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"analysis_profile\":{\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"parameters\":{\"upstream_analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"mach-o\",\"architecture\":\"arm64\",\"available_architectures\":[\"arm64\"],\"import_mode\":\"ephemeral-source-immutable\",\"annotation_policy\":\"atomic-function-entry-metadata-v1\",\"load_image_observations\":\"source-mappings-entry-context-v2\",\"function_body_evidence\":\"complete-inclusive-ranges-v1\",\"function_references\":\"complete-body-and-entry-reference-manager-v2\",\"call_relationship_coverage\":\"function-body-call-coverage-v5\",\"function_dossier_coverage\":\"observed-facets-and-call-relationships-v1\",\"string_inventory_evidence\":\"defined-data-coverage-v1\",\"location_resolution\":\"explicit-address-exact-entry-symbol-first-v3\",\"procedure_file_offset_resolution\":\"address-first-unique-target-source-mapping-v2\",\"instruction_flow_evidence\":\"decoded-return-pcode-v1\",\"instruction_references\":\"exact-address-incoming-without-synthetic-entry-v2\",\"function_boundary_observations\":\"ghidra-function-boundary-limitations-v4\",\"no_return_repair\":\"returning-imports-decoded-return-v2\",\"process_launch\":\"inspected-jvm-launch-support-v1\",\"jump_table_evidence\":\"typed-case-default-blocks-v1\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default+disabled:Objective-C Message Analyzer,Decompiler Switch Analysis\",\"analysis_options\":{\"disabled_analyzers\":[\"Objective-C Message Analyzer\",\"Decompiler Switch Analysis\"]},\"function_coordinate_context\":{\"kind\":\"native-function-coordinate-context-v1\",\"selected_image\":null,\"mapping_sha256\":\"55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198\"}},\"digest\":\"d947087a8be51a8c39faf5b0d9c28280446262660ee39a91896b08abba746468\"},\"source_limitations\":\"provider-operation-caveats-v1\",\"workflow_revision\":3},\"digest\":\"ceb1341a071921fa131cbf824c1df495facab0c208bf5a7cabb8b31b4dd06fee\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"batch_decompile\",\"parameters\":{\"addresses\":[\"0x6d70c\",\"0x84e8c\"]},\"raw_result\":null,\"normalized_result\":{\"items\":[{\"address\":\"0x6d70c\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x6d70c\",\"name\":\"___43-[EXXjxe_UXTorqnqbpvJicrxJZgPnjISMtJYDfYZL]_block_invoke\"},\"status\":\"ok\",\"pseudocode\":\"\\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\\n   _objc_retain_fixup */\\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\\n\\nvoid ___43__EXXjxe_UXTorqnqbpvJicrxJZgPnjISMtJYDfYZL__block_invoke(long param_1,undefined8 param_2)\\n\\n{\\n  int iVar1;\\n  undefined8 uVar2;\\n  undefined8 uVar3;\\n  undefined8 uVar4;\\n  undefined8 uVar5;\\n  undefined8 uVar6;\\n  undefined8 uVar7;\\n  dispatch_time_t dVar8;\\n  undefined8 extraout_x1;\\n  undefined8 extraout_x1_00;\\n  undefined8 extraout_x1_01;\\n  undefined8 extraout_x1_02;\\n  undefined8 extraout_x1_03;\\n  undefined8 extraout_x1_04;\\n  undefined8 extraout_x1_05;\\n  undefined8 extraout_x1_06;\\n  undefined8 extraout_x1_07;\\n  undefined8 extraout_x1_08;\\n  undefined8 extraout_x1_09;\\n  undefined8 extraout_x1_10;\\n  undefined8 extraout_x1_11;\\n  undefined8 extraout_x1_12;\\n  undefined8 extraout_x1_13;\\n  undefined8 extraout_x1_14;\\n  undefined8 extraout_x1_15;\\n  undefined8 extraout_x1_16;\\n  undefined1 auVar9 [16];\\n  undefined8 local_70;\\n  long local_68;\\n  \\n  local_68 = *(long *)PTR____stack_chk_guard_00350258;\\n  uVar2 = _objc_msgSend_getTextView(param_2);\\n  auVar9 = _objc_msgSend_text(uVar2);\\n  iVar1 = _objc_msgSend_isEqualToString_(auVar9._0_8_,auVar9._8_8_,&cf_b_aa);\\n  if (iVar1 == 0) {\\n    PKCToastWithIcon((NSString *)&cf__gsQlbR,(NSString *)&cf_xmark_circle_fill);\\n  }\\n  else {\\n    uVar2 = _objc_msgSend_stringWithFormat_(&_OBJC_CLASS___NSString,extraout_x1,&cf_gh____5);\\n    _objc_getClass(\\\"MMContext\\\");\\n    uVar3 = _objc_msgSend_activeUserContext();\\n    auVar9 = _objc_getClass(\\\"CContactMgr\\\");\\n    auVar9 = _objc_msgSend_getService_(uVar3,auVar9._8_8_,auVar9._0_8_);\\n    uVar3 = auVar9._0_8_;\\n    iVar1 = _objc_msgSend_isInContactList_(uVar3,auVar9._8_8_,&cf_gh_9h4llr620p3f);\\n    if (iVar1 == 0) {\\n      auVar9 = _objc_msgSend_getContactForSearchByName_(uVar3,extraout_x1_00,uVar2);\\n      uVar4 = auVar9._0_8_;\\n      _objc_msgSend_setM_uiCertificationFlag_(uVar4,auVar9._8_8_,0x18);\\n      _objc_getClass(\\\"ContactInfoViewController\\\");\\n      _objc_msgSend_alloc();\\n      auVar9 = _objc_msgSend_init();\\n      uVar5 = auVar9._0_8_;\\n      _objc_msgSend_setPkcContactInfoViewController_\\n                (*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar5);\\n      _objc_msgSend_setM_contact_(uVar5,extraout_x1_01,uVar4);\\n      _objc_getClass(\\\"BrandProfileEnterInfo\\\");\\n      _objc_msgSend_alloc();\\n      auVar9 = _objc_msgSend_init();\\n      uVar6 = auVar9._0_8_;\\n      _objc_msgSend_setPkcBrandProfileEnterInfo_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar6)\\n      ;\\n      _objc_msgSend_setSessionType_(uVar6,extraout_x1_02,10);\\n      _objc_msgSend_setSearchKeyword_(uVar6,extraout_x1_03,&cf_letsgopkc);\\n      _objc_getClass(\\\"NewBrandUserContactInfoAssist\\\");\\n      auVar9 = _objc_msgSend_alloc();\\n      auVar9 = _objc_msgSend_initWithContact_delegate_profileEnterInfo_\\n                         (auVar9._0_8_,auVar9._8_8_,uVar4,uVar5,uVar6);\\n      uVar6 = auVar9._0_8_;\\n      _objc_msgSend_setPkcNewBrandUserContactInfoAssist_\\n                (*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar6);\\n      auVar9 = _objc_msgSend_getContactVerifyLogic(uVar5);\\n      uVar5 = auVar9._0_8_;\\n      _objc_msgSend_setPkcCContactVerifyLogic_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar5);\\n      _objc_getClass(\\\"CVerifyContactWrap\\\");\\n      _objc_msgSend_alloc();\\n      auVar9 = _objc_msgSend_init();\\n      uVar7 = auVar9._0_8_;\\n      _objc_msgSend_setPkcCVerifyContactWrap_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar7);\\n      _objc_msgSend_setM_nsUsrName_(uVar7,extraout_x1_04,uVar2);\\n      _objc_msgSend_setM_nsOriginalUsrName_(uVar7,extraout_x1_05,uVar2);\\n      _objc_msgSend_setM_uiScene_(uVar7,extraout_x1_06,0x57);\\n      _objc_msgSend_setHasReportData_(uVar7,extraout_x1_07,1);\\n      _objc_msgSend_setM_oVerifyContact_(uVar7,extraout_x1_08,uVar4);\\n      _objc_msgSend_setM_delegate_(uVar5,extraout_x1_09,uVar6);\\n      local_70 = uVar7;\\n      auVar9 = _objc_msgSend_arrayWithObjects_count_\\n                         (&_OBJC_CLASS___NSArray,extraout_x1_10,&local_70,1);\\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_arrVerifyContactWrap);\\n      auVar9 = _objc_msgSend_numberWithInt_(&_OBJC_CLASS___NSNumber,extraout_x1_11,0x57);\\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_uiFriendScene);\\n      auVar9 = _objc_msgSend_numberWithInt_(&_OBJC_CLASS___NSNumber,extraout_x1_12,1);\\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_uiOpCode);\\n      _objc_msgSend_modifyVerifyContactWrap_(uVar6,extraout_x1_13,uVar7);\\n      _objc_msgSend_startForAddVerifyMsg_parentView_(uVar5,extraout_x1_14,uVar7,0);\\n      iVar1 = _objc_msgSend_doVerify_(uVar5,extraout_x1_15,0);\\n      if (iVar1 == 0) {\\n        PKCToastWithIcon((NSString *)&cf_1Y_yd__6RsQl,(NSString *)&cf_xmark_circle_fill);\\n      }\\n      else {\\n        PKCToastWithIcon((NSString *)&cf_d____OvsQld_,(NSString *)&cf_sparkles);\\n        _objc_msgSend_addContactInternal_(uVar3,extraout_x1_16,uVar4);\\n      }\\n      dVar8 = _dispatch_time(0,6000000000);\\n      _dispatch_after(dVar8,PTR___dispatch_main_q_00350270,&___block_literal_global_260);\\n    }\\n    else {\\n      PKCToastWithIcon((NSString *)&cf_1Y_HQsQ_,(NSString *)&cf_xmark_circle_fill);\\n    }\\n  }\\n  if (*(long *)PTR____stack_chk_guard_00350258 != local_68) {\\n                    /* WARNING: Subroutine does not return */\\n    ___stack_chk_fail(0);\\n  }\\n  return;\\n}\\n\\n\"},{\"address\":\"0x84e8c\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x84e8c\",\"name\":\"EXXjxe::onFollowTextState:\"},\"status\":\"ok\",\"pseudocode\":\"\\n/* WARNING: Function: _objc_retain replaced with injection: _objc_retain_fixup */\\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\\n   _objc_retain_fixup */\\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\\n/* Function Stack Size: 0x18 bytes */\\n\\nvoid EXXjxe::onFollowTextState_(ID param_1,SEL param_2,ID param_3)\\n\\n{\\n  undefined8 uVar1;\\n  undefined8 uVar2;\\n  undefined8 uVar3;\\n  undefined8 extraout_x1;\\n  undefined1 auVar4 [16];\\n  undefined *local_68;\\n  undefined8 local_60;\\n  code *local_58;\\n  undefined *puStack_50;\\n  undefined8 local_48;\\n  \\n  _objc_getClass(\\\"MMContext\\\");\\n  uVar1 = _objc_msgSend_activeUserContext();\\n  auVar4 = _objc_getClass(\\\"CContactMgr\\\");\\n  uVar1 = _objc_msgSend_getService_(uVar1,auVar4._8_8_,auVar4._0_8_);\\n  auVar4 = _objc_msgSend_m_userData(param_3);\\n  auVar4 = _objc_msgSend_objectForKeyedSubscript_(auVar4._0_8_,auVar4._8_8_,&cf_user);\\n  uVar2 = _objc_msgSend_getContactForSearchByName_(uVar1,auVar4._8_8_,auVar4._0_8_);\\n  auVar4 = _objc_msgSend_m_userData(param_3);\\n  auVar4 = _objc_msgSend_objectForKeyedSubscript_(auVar4._0_8_,auVar4._8_8_,&cf_chatName);\\n  uVar1 = _objc_msgSend_getContactForSearchByName_(uVar1,auVar4._8_8_,auVar4._0_8_);\\n  _objc_getClass(\\\"ContactInfoViewController\\\");\\n  _objc_msgSend_alloc();\\n  auVar4 = _objc_msgSend_init();\\n  uVar3 = auVar4._0_8_;\\n  _objc_msgSend_setM_contact_(uVar3,auVar4._8_8_,uVar2);\\n  _objc_msgSend_setM_chatContact_(uVar3,extraout_x1,uVar1);\\n  uVar1 = _objc_msgSend_pkcBC(param_1);\\n  auVar4 = _objc_msgSend_navigationController(uVar1);\\n  local_68 = PTR___NSConcreteStackBlock_00350240;\\n  local_60 = 0xc2000000;\\n  local_58 = ___28__EXXjxe_onFollowTextState___block_invoke;\\n  puStack_50 = &___block_descriptor_40_e8_32s_e5_v8__0l;\\n  local_48 = uVar3;\\n  _objc_msgSend_PushViewController_animated_completion_(auVar4._0_8_,auVar4._8_8_,uVar3,1,&local_68)\\n  ;\\n  return;\\n}\\n\\n\"}],\"total\":2,\"succeeded\":2,\"failed\":0},\"confidence\":\"derived\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Derived by an REA composed workflow.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.\",\"Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.\",\"Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: External functions and functions without an analyzable body return null; other decompiler failures remain explicit.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x6db4c to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.\",\"Ghidra (ghidra 12.1.4) procedure_pseudo_code: Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"address\",\"address\":\"0x6d70c\"},{\"kind\":\"address\",\"address\":\"0x84e8c\"}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_ce63efca667a2f76e6073655830d0dadfabec5a3a5ea1b5ec676baa73a2cba62",
+    "subject": {
+      "name": "PKCWeChatTools.dylib",
+      "digest": {
+        "sha256": "b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6"
+      },
+      "local_path": "/workspace/plugin-analysis/samples/b15e90587e4de1861eb198ac401c82153f77999b56deba9353848a6145fc86e6/PKCWeChatTools.dylib",
+      "format": "mach-o",
+      "architecture": "arm64"
+    },
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "rea-workflow",
+        "name": "REA composed investigation workflow",
+        "version": "1"
+      },
+      "parameters": {
+        "upstream_analysis_profile": {
+          "provider": {
+            "id": "ghidra",
+            "name": "Ghidra",
+            "version": "12.1.4"
+          },
+          "parameters": {
+            "target_kind": "executable",
+            "target_format": "mach-o",
+            "architecture": "arm64",
+            "available_architectures": [
+              "arm64"
+            ],
+            "import_mode": "ephemeral-source-immutable",
+            "annotation_policy": "atomic-function-entry-metadata-v1",
+            "load_image_observations": "source-mappings-entry-context-v2",
+            "function_body_evidence": "complete-inclusive-ranges-v1",
+            "function_references": "complete-body-and-entry-reference-manager-v2",
+            "call_relationship_coverage": "function-body-call-coverage-v5",
+            "function_dossier_coverage": "observed-facets-and-call-relationships-v1",
+            "string_inventory_evidence": "defined-data-coverage-v1",
+            "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+            "procedure_file_offset_resolution": "address-first-unique-target-source-mapping-v2",
+            "instruction_flow_evidence": "decoded-return-pcode-v1",
+            "instruction_references": "exact-address-incoming-without-synthetic-entry-v2",
+            "function_boundary_observations": "ghidra-function-boundary-limitations-v4",
+            "no_return_repair": "returning-imports-decoded-return-v2",
+            "process_launch": "inspected-jvm-launch-support-v1",
+            "jump_table_evidence": "typed-case-default-blocks-v1",
+            "decompiler_jump_loads": true,
+            "loader": "auto-from-header",
+            "language_id": "auto-from-header",
+            "compiler_spec_id": "auto-default",
+            "analyzer_preset": "ghidra-default+disabled:Objective-C Message Analyzer,Decompiler Switch Analysis",
+            "analysis_options": {
+              "disabled_analyzers": [
+                "Objective-C Message Analyzer",
+                "Decompiler Switch Analysis"
+              ]
+            },
+            "function_coordinate_context": {
+              "kind": "native-function-coordinate-context-v1",
+              "selected_image": null,
+              "mapping_sha256": "55a7964dc0bcdf067484a281c658e6ca8457a49405e0ea9dbd080366ee4c3198"
+            }
+          },
+          "digest": "d947087a8be51a8c39faf5b0d9c28280446262660ee39a91896b08abba746468"
+        },
+        "source_limitations": "provider-operation-caveats-v1",
+        "workflow_revision": 3
+      },
+      "digest": "ceb1341a071921fa131cbf824c1df495facab0c208bf5a7cabb8b31b4dd06fee"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "batch_decompile",
+    "parameters": {
+      "addresses": [
+        "0x6d70c",
+        "0x84e8c"
+      ]
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "items": [
+        {
+          "address": "0x6d70c",
+          "procedure": {
+            "status": "resolved",
+            "address": "0x6d70c",
+            "name": "___43-[EXXjxe_UXTorqnqbpvJicrxJZgPnjISMtJYDfYZL]_block_invoke"
+          },
+          "status": "ok",
+          "pseudocode": "\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\n   _objc_retain_fixup */\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\n\nvoid ___43__EXXjxe_UXTorqnqbpvJicrxJZgPnjISMtJYDfYZL__block_invoke(long param_1,undefined8 param_2)\n\n{\n  int iVar1;\n  undefined8 uVar2;\n  undefined8 uVar3;\n  undefined8 uVar4;\n  undefined8 uVar5;\n  undefined8 uVar6;\n  undefined8 uVar7;\n  dispatch_time_t dVar8;\n  undefined8 extraout_x1;\n  undefined8 extraout_x1_00;\n  undefined8 extraout_x1_01;\n  undefined8 extraout_x1_02;\n  undefined8 extraout_x1_03;\n  undefined8 extraout_x1_04;\n  undefined8 extraout_x1_05;\n  undefined8 extraout_x1_06;\n  undefined8 extraout_x1_07;\n  undefined8 extraout_x1_08;\n  undefined8 extraout_x1_09;\n  undefined8 extraout_x1_10;\n  undefined8 extraout_x1_11;\n  undefined8 extraout_x1_12;\n  undefined8 extraout_x1_13;\n  undefined8 extraout_x1_14;\n  undefined8 extraout_x1_15;\n  undefined8 extraout_x1_16;\n  undefined1 auVar9 [16];\n  undefined8 local_70;\n  long local_68;\n  \n  local_68 = *(long *)PTR____stack_chk_guard_00350258;\n  uVar2 = _objc_msgSend_getTextView(param_2);\n  auVar9 = _objc_msgSend_text(uVar2);\n  iVar1 = _objc_msgSend_isEqualToString_(auVar9._0_8_,auVar9._8_8_,&cf_b_aa);\n  if (iVar1 == 0) {\n    PKCToastWithIcon((NSString *)&cf__gsQlbR,(NSString *)&cf_xmark_circle_fill);\n  }\n  else {\n    uVar2 = _objc_msgSend_stringWithFormat_(&_OBJC_CLASS___NSString,extraout_x1,&cf_gh____5);\n    _objc_getClass(\"MMContext\");\n    uVar3 = _objc_msgSend_activeUserContext();\n    auVar9 = _objc_getClass(\"CContactMgr\");\n    auVar9 = _objc_msgSend_getService_(uVar3,auVar9._8_8_,auVar9._0_8_);\n    uVar3 = auVar9._0_8_;\n    iVar1 = _objc_msgSend_isInContactList_(uVar3,auVar9._8_8_,&cf_gh_9h4llr620p3f);\n    if (iVar1 == 0) {\n      auVar9 = _objc_msgSend_getContactForSearchByName_(uVar3,extraout_x1_00,uVar2);\n      uVar4 = auVar9._0_8_;\n      _objc_msgSend_setM_uiCertificationFlag_(uVar4,auVar9._8_8_,0x18);\n      _objc_getClass(\"ContactInfoViewController\");\n      _objc_msgSend_alloc();\n      auVar9 = _objc_msgSend_init();\n      uVar5 = auVar9._0_8_;\n      _objc_msgSend_setPkcContactInfoViewController_\n                (*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar5);\n      _objc_msgSend_setM_contact_(uVar5,extraout_x1_01,uVar4);\n      _objc_getClass(\"BrandProfileEnterInfo\");\n      _objc_msgSend_alloc();\n      auVar9 = _objc_msgSend_init();\n      uVar6 = auVar9._0_8_;\n      _objc_msgSend_setPkcBrandProfileEnterInfo_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar6)\n      ;\n      _objc_msgSend_setSessionType_(uVar6,extraout_x1_02,10);\n      _objc_msgSend_setSearchKeyword_(uVar6,extraout_x1_03,&cf_letsgopkc);\n      _objc_getClass(\"NewBrandUserContactInfoAssist\");\n      auVar9 = _objc_msgSend_alloc();\n      auVar9 = _objc_msgSend_initWithContact_delegate_profileEnterInfo_\n                         (auVar9._0_8_,auVar9._8_8_,uVar4,uVar5,uVar6);\n      uVar6 = auVar9._0_8_;\n      _objc_msgSend_setPkcNewBrandUserContactInfoAssist_\n                (*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar6);\n      auVar9 = _objc_msgSend_getContactVerifyLogic(uVar5);\n      uVar5 = auVar9._0_8_;\n      _objc_msgSend_setPkcCContactVerifyLogic_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar5);\n      _objc_getClass(\"CVerifyContactWrap\");\n      _objc_msgSend_alloc();\n      auVar9 = _objc_msgSend_init();\n      uVar7 = auVar9._0_8_;\n      _objc_msgSend_setPkcCVerifyContactWrap_(*(undefined8 *)(param_1 + 0x20),auVar9._8_8_,uVar7);\n      _objc_msgSend_setM_nsUsrName_(uVar7,extraout_x1_04,uVar2);\n      _objc_msgSend_setM_nsOriginalUsrName_(uVar7,extraout_x1_05,uVar2);\n      _objc_msgSend_setM_uiScene_(uVar7,extraout_x1_06,0x57);\n      _objc_msgSend_setHasReportData_(uVar7,extraout_x1_07,1);\n      _objc_msgSend_setM_oVerifyContact_(uVar7,extraout_x1_08,uVar4);\n      _objc_msgSend_setM_delegate_(uVar5,extraout_x1_09,uVar6);\n      local_70 = uVar7;\n      auVar9 = _objc_msgSend_arrayWithObjects_count_\n                         (&_OBJC_CLASS___NSArray,extraout_x1_10,&local_70,1);\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_arrVerifyContactWrap);\n      auVar9 = _objc_msgSend_numberWithInt_(&_OBJC_CLASS___NSNumber,extraout_x1_11,0x57);\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_uiFriendScene);\n      auVar9 = _objc_msgSend_numberWithInt_(&_OBJC_CLASS___NSNumber,extraout_x1_12,1);\n      _objc_msgSend_setValue_forKey_(uVar5,auVar9._8_8_,auVar9._0_8_,&cf_m_uiOpCode);\n      _objc_msgSend_modifyVerifyContactWrap_(uVar6,extraout_x1_13,uVar7);\n      _objc_msgSend_startForAddVerifyMsg_parentView_(uVar5,extraout_x1_14,uVar7,0);\n      iVar1 = _objc_msgSend_doVerify_(uVar5,extraout_x1_15,0);\n      if (iVar1 == 0) {\n        PKCToastWithIcon((NSString *)&cf_1Y_yd__6RsQl,(NSString *)&cf_xmark_circle_fill);\n      }\n      else {\n        PKCToastWithIcon((NSString *)&cf_d____OvsQld_,(NSString *)&cf_sparkles);\n        _objc_msgSend_addContactInternal_(uVar3,extraout_x1_16,uVar4);\n      }\n      dVar8 = _dispatch_time(0,6000000000);\n      _dispatch_after(dVar8,PTR___dispatch_main_q_00350270,&___block_literal_global_260);\n    }\n    else {\n      PKCToastWithIcon((NSString *)&cf_1Y_HQsQ_,(NSString *)&cf_xmark_circle_fill);\n    }\n  }\n  if (*(long *)PTR____stack_chk_guard_00350258 != local_68) {\n                    /* WARNING: Subroutine does not return */\n    ___stack_chk_fail(0);\n  }\n  return;\n}\n\n"
+        },
+        {
+          "address": "0x84e8c",
+          "procedure": {
+            "status": "resolved",
+            "address": "0x84e8c",
+            "name": "EXXjxe::onFollowTextState:"
+          },
+          "status": "ok",
+          "pseudocode": "\n/* WARNING: Function: _objc_retain replaced with injection: _objc_retain_fixup */\n/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:\n   _objc_retain_fixup */\n/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */\n/* Function Stack Size: 0x18 bytes */\n\nvoid EXXjxe::onFollowTextState_(ID param_1,SEL param_2,ID param_3)\n\n{\n  undefined8 uVar1;\n  undefined8 uVar2;\n  undefined8 uVar3;\n  undefined8 extraout_x1;\n  undefined1 auVar4 [16];\n  undefined *local_68;\n  undefined8 local_60;\n  code *local_58;\n  undefined *puStack_50;\n  undefined8 local_48;\n  \n  _objc_getClass(\"MMContext\");\n  uVar1 = _objc_msgSend_activeUserContext();\n  auVar4 = _objc_getClass(\"CContactMgr\");\n  uVar1 = _objc_msgSend_getService_(uVar1,auVar4._8_8_,auVar4._0_8_);\n  auVar4 = _objc_msgSend_m_userData(param_3);\n  auVar4 = _objc_msgSend_objectForKeyedSubscript_(auVar4._0_8_,auVar4._8_8_,&cf_user);\n  uVar2 = _objc_msgSend_getContactForSearchByName_(uVar1,auVar4._8_8_,auVar4._0_8_);\n  auVar4 = _objc_msgSend_m_userData(param_3);\n  auVar4 = _objc_msgSend_objectForKeyedSubscript_(auVar4._0_8_,auVar4._8_8_,&cf_chatName);\n  uVar1 = _objc_msgSend_getContactForSearchByName_(uVar1,auVar4._8_8_,auVar4._0_8_);\n  _objc_getClass(\"ContactInfoViewController\");\n  _objc_msgSend_alloc();\n  auVar4 = _objc_msgSend_init();\n  uVar3 = auVar4._0_8_;\n  _objc_msgSend_setM_contact_(uVar3,auVar4._8_8_,uVar2);\n  _objc_msgSend_setM_chatContact_(uVar3,extraout_x1,uVar1);\n  uVar1 = _objc_msgSend_pkcBC(param_1);\n  auVar4 = _objc_msgSend_navigationController(uVar1);\n  local_68 = PTR___NSConcreteStackBlock_00350240;\n  local_60 = 0xc2000000;\n  local_58 = ___28__EXXjxe_onFollowTextState___block_invoke;\n  puStack_50 = &___block_descriptor_40_e8_32s_e5_v8__0l;\n  local_48 = uVar3;\n  _objc_msgSend_PushViewController_animated_completion_(auVar4._0_8_,auVar4._8_8_,uVar3,1,&local_68)\n  ;\n  return;\n}\n\n"
+        }
+      ],
+      "total": 2,
+      "succeeded": 2,
+      "failed": 0
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+      "Ghidra (ghidra 12.1.4) address_name, procedure_address, procedure_pseudo_code: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+      "Ghidra (ghidra 12.1.4) procedure_address: External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Ghidra Listing reports a terminal call at 0x6db4c to 0x298880 ___stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.",
+      "Ghidra (ghidra 12.1.4) procedure_pseudo_code: Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "address",
+        "address": "0x6d70c"
+      },
+      {
+        "kind": "address",
+        "address": "0x84e8c"
+      }
+    ],
+    "evidence_links": []
+  }
+}

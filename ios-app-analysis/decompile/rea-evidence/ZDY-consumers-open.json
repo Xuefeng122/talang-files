@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"/workspace/plugin-analysis/samples/1ee0c3d6af1ab537e22dbf3276c69f3fb6255e77b8a7251e695b90df99551d93/ZDY_v1.3.8.dylib\",\"format\":\"mach-o\",\"kind\":\"executable\",\"sha256\":\"1ee0c3d6af1ab537e22dbf3276c69f3fb6255e77b8a7251e695b90df99551d93\",\"architecture\":\"arm64\"}}"
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "/workspace/plugin-analysis/samples/1ee0c3d6af1ab537e22dbf3276c69f3fb6255e77b8a7251e695b90df99551d93/ZDY_v1.3.8.dylib",
+      "format": "mach-o",
+      "kind": "executable",
+      "sha256": "1ee0c3d6af1ab537e22dbf3276c69f3fb6255e77b8a7251e695b90df99551d93",
+      "architecture": "arm64"
+    }
+  }
+}
